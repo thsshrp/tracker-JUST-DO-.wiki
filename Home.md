@@ -13,7 +13,7 @@ Welcome to the tracker-JUST-DO- wiki!
 
 ### 2.  Форматы API и интеграция
 *(Здесь описываются форматы параметров и возвращаемых значений для связи Frontend и Backend)*
-- [Спецификация API (Endpoints)]()
+- [Спецификация API (Endpoints)](https://github.com/thsshrp/tracker-JUST-DO-/wiki/API%E2%80%90Endpoint%E2%80%90%D0%9F%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C)
 - [Правила написания функций-заглушек (Mocks)]()
 
 ### 3.  Структура данных
