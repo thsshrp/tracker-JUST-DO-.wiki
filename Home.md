@@ -6,8 +6,7 @@ Welcome to the tracker-JUST-DO- wiki!
 ## 🗂 Оглавление базы знаний
 
 ### 1.  Прототипы интерфейсов
-*(Здесь будут ссылки на макеты в Figma и описание экранов)*
-- [Ссылка на проект в фигма (Календарь привычек)](https://www.figma.com/file/7ofPYK0SpWDTMjKsrUcxlG?t=xrHhXwau1pUUyOSp-0&type=design&mode=design&fuid=1199760704573489486)
+- [Ссылка на проект в фигме (Полный макет приложения)](https://www.figma.com/file/7ofPYK0SpWDTMjKsrUcxlG?t=xrHhXwau1pUUyOSp-0&type=design&mode=design&fuid=1199760704573489486)
 
 ### 2.  Форматы API и интеграция
 *(Здесь описываются форматы параметров и возвращаемых значений для связи Frontend и Backend)*
