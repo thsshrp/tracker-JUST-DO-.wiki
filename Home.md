@@ -19,6 +19,7 @@ Welcome to the tracker-JUST-DO- wiki!
 - [UML диаграмма ВАРИАНТОВ](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2.svg)
 -  [UML диаграмма КЛАССОВ](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2.svg)
 
-
+### 4. Технические требования к проекту JUST DO
+- [Подробное тз](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/requirements.md)
 ---
 **Правило для команды:** Любая выполненная задача, меняющая форматы данных или добавляющая новые экраны, должна сопровождаться обновлением соответствующего раздела в этой Wiki!
