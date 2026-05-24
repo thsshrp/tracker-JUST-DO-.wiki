@@ -23,7 +23,7 @@ Welcome to the tracker-JUST-DO- wiki!
 - [Подробное тз](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/requirements.md)
 
 ### 5. Архитектура проекта
-- [Описание арзитектуры проекта с ссылками(на самом деле скриптом для юмл диаграмм) на UML диаграммы](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/architecture.md)
+- [Описание архитектуры проекта с ссылками(на самом деле скриптом для юмл диаграмм) на UML диаграммы](https://github.com/thsshrp/tracker-JUST-DO-/blob/main/docs/architecture.md)
 
 
 ---
